@@ -1,3 +1,4 @@
+
 import {
   CalendarCheck2,
   History,
@@ -15,7 +16,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "Dashboard",
     shortTitle: "Overview",
     description:
-      "Central command view showing system connectivity and upcoming air quality modules.",
+      "Central command view showing system connectivity and air quality information.",
     icon: LayoutDashboard,
     plannedIntegrations: [
       "FastAPI Backend (/health)",
@@ -28,7 +29,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "Outdoor Activity Advisor",
     shortTitle: "Outdoor Advisor",
     description:
-      "Helps plan outdoor exercise, commuting, and family walks based on real air quality forecasts.",
+      "Helps plan outdoor exercise, commuting, and family walks based on hourly air quality forecasts.",
     icon: Trees,
     plannedIntegrations: ["Open-Meteo Air Quality API", "OpenAQ", "Gemini API"],
   },
@@ -37,7 +38,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "Indoor Air Quality Coach",
     shortTitle: "Indoor Coach",
     description:
-      "Provides practical ventilation, filtration, and indoor air safety guidance tailored to your home.",
+      "Provides practical ventilation, filtration, and indoor air safety guidance for your home.",
     icon: Wind,
     plannedIntegrations: ["Firebase Firestore", "Gemini API", "Open-Meteo Air Quality API"],
   },
@@ -55,7 +56,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "AI Assistant",
     shortTitle: "AI Assistant",
     description:
-      "Conversational air quality assistant powered by Gemini to explain local conditions in simple language.",
+      "Provides rule-based air quality guidance and explains local conditions in simple language.",
     icon: Sparkles,
     plannedIntegrations: ["Gemini API", "FastAPI Backend", "OpenAQ"],
   },
@@ -64,7 +65,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "Household Profile",
     shortTitle: "Household",
     description:
-      "Stores household preferences, sensitivity levels, and home ventilation setup in Firestore.",
+      "Planned household preferences and home ventilation profile management.",
     icon: Home,
     plannedIntegrations: ["Firebase Firestore", "FastAPI Backend"],
   },
@@ -73,7 +74,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
     label: "Pollution History",
     shortTitle: "History",
     description:
-      "Tracks historical air quality observations and personal exposure logs over time.",
+      "Planned historical air quality observations and personal exposure tracking.",
     icon: History,
     plannedIntegrations: ["OpenAQ", "Open-Meteo Air Quality API", "Firebase Firestore"],
   },
@@ -84,24 +85,24 @@ export const PLANNED_INTEGRATIONS: PlannedIntegration[] = [
     name: "Open-Meteo Air Quality API",
     category: "Air Quality Forecast",
     purpose: "Hourly urban pollutant & AQI forecasts",
-    statusLabel: "Not connected yet",
+    statusLabel: "Connected",
   },
   {
     name: "OpenAQ",
     category: "Ground Sensors",
     purpose: "Real-world air monitoring station readings",
-    statusLabel: "Not connected yet",
+    statusLabel: "Planned",
   },
   {
     name: "Firebase Firestore",
     category: "Database",
     purpose: "Household profiles & saved history",
-    statusLabel: "Not connected yet",
+    statusLabel: "Planned",
   },
   {
     name: "Gemini API",
     category: "AI Reasoning",
     purpose: "Personalized guidance & chat assistant",
-    statusLabel: "Not connected yet",
+    statusLabel: "Planned",
   },
 ];
